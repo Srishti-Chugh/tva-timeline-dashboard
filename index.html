@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Timeline Monitor: the multiverse spine</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="w">
+<header class="top"><img class="logo2" src="assets/tva-logo.webp" alt="Time Variance Authority logo" onerror="this.style.display='none'"><div><div class="ttl">Timeline monitoring terminal</div><div class="sm">Case file: the multiverse spine · Operator: you</div></div><div class="pill" id="mode"></div></header>
+<div class="tiles" id="tiles"></div>
+<section class="pn mon"><div class="ph"><span>Timeline monitor</span><span class="mut" id="prog"></span><span class="ph2"><button class="b g" id="auto" data-a="au">Auto-play</button><button class="b g" id="mx" data-a="mx">Explore what-ifs</button></span></div><div class="crt"><div class="screen"><div class="tk"><span id="tk"></span></div><div class="sc" id="sc"><svg id="tree" viewBox="0 0 1376 300" width="1376" height="300" role="img" aria-label="Timeline with branches"></svg></div><div class="rd"><span id="rl"></span><span id="rr"></span></div></div></div></section>
+<section class="pn" id="deck"><div class="deckh">TVA ANALYST TACTICAL DECK</div><div class="fa" id="fa"></div><div id="dos"></div><div class="mp" id="mp"></div></section>
+
+<section class="pn p" id="cmp" style="margin-bottom:12px"></section>
+<section class="pn p" id="res"></section>
+<div id="lab"><h3 class="sec">Play with the numbers</h3><div class="grid">
+<section class="pn p" id="q"><h3>Can the TVA keep up?</h3><p class="sm">New timelines keep splitting off, and the TVA deletes them. Which one is faster?</p><label>New branches per day: <b id="lv"></b><input id="lam" type="range" min="1" max="20" value="3"></label><label>Branches the TVA can prune per day: <b id="mv"></b><input id="mu" type="range" min="1" max="20" value="5"></label><svg id="qc" viewBox="0 0 280 76" style="width:100%;height:auto"></svg><p class="sm" id="qt"></p><p class="mut sm">Each day the unpruned backlog grows by (new branches − pruned branches) and never drops below zero.</p><div class="nav"><button class="b g" data-a="q1">Slow splitting: TVA copes</button><button class="b g" data-a="q2">Fast splitting: TVA overwhelmed</button></div></section>
+<section class="pn p" id="ic"><h3>Incursion clock</h3><p class="sm">The more universes exist, the sooner two of them crash into each other.</p><label>Universes in the multiverse: <b id="nv"></b><input id="nu" type="range" min="2" max="200" value="12"></label><svg id="icv" viewBox="0 0 280 76" style="width:100%;height:auto"></svg><p class="sm" id="it"></p><p class="mut sm">Collision rate = r × number of pairs. Chance of at least one by time t = 1 − e^(−rate × t), the same maths as gas molecules colliding.</p><div class="nav"><button class="b g" data-a="i1">5 universes</button><button class="b g" data-a="i2">100 universes</button></div></section>
+</div></div>
+<p class="fine">Fan-made and unofficial; not affiliated with Marvel or Disney. Events come from public recaps. The “Depends on” links, world-state flags and every number in the model (see the MODEL block in the code) are my assumptions, not official canon. Contains spoilers for films and shows released before Avengers: Doomsday. The TVA logo and Miss Minutes artwork belong to Marvel and Disney and appear here only in an unofficial fan project.</p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
